@@ -25,6 +25,7 @@
 |---|---|
 | `vector_form_horizon_contour.py` | Базовый контур V5–V7 |
 | `…_v8.py` | Наблюдатель контекста и шлюз вывода |
+| `…_v9.py` | Временной контекст: тренды, осцилляции, свежесть опоры |
 | `…_v10.py` | Охранник диалога («глаза») |
 | `…_v11.py` | Охранник с моделью и 44 размеченными фразами |
 | `…_v11_5.py` | Ядро структурного поиска: базовые сущности и типы |
@@ -33,13 +34,11 @@
 
 Запуск самопроверок / Running self-tests: `python3 <файл>.py`
 
-### Пробелы / Known gaps
-
-- **`vector_form_horizon_contour_v9.py` утерян.** Без него не запускаются v10 и v11. Файлы оставлены как есть, ради истории. / *v9 is lost; v10 and v11 cannot run without it.*
-
 ### Правки / Changes
 
 - `peer_protocol_1.1.1.py`: в самопроверках 8 и 13 кэшу дан фиксированный `clock`. Раньше проверка `in` брала настоящее время и считала все тестовые записи просроченными, поэтому тесты падали. Код протокола не менялся. / *Self-tests 8 and 13 now give the cache a fixed `clock`; the protocol code itself is unchanged.*
+
+- `vector_form_horizon_contour_v9.py` нашёлся и добавлен. Теперь самопроверки v10 и v11 проходят. / *v9 was found and added; v10 and v11 self-tests now pass.*
 
 ## Роман и канон / Novel vs. canon
 
