@@ -6,7 +6,7 @@
 
 Автор / Author: **Лекс Ди / Lex D.** · [lexdtuk.substack.com](https://lexdtuk.substack.com/)
 
-Другие книги / Other books: «Артём», «Курьер» / *The Courier* ([the-courier](https://github.com/lexdtuk/the-courier)), «Богомол» ([bogomol](https://github.com/lexdtuk/bogomol))
+Другие книги / Other books: «Артём», «Курьер» / *The Courier* ([the-courier](https://github.com/lexdtuk/the-courier)), «Богомол» ([bogomol](https://github.com/lexdtuk/bogomol)), «Первокод» ([pervokod](https://github.com/lexdtuk/pervokod))
 
 ---
 
