@@ -26,7 +26,7 @@ The book is written as the node's log: timestamps, `verified_fact` / `hypothesis
 
 ## Где читать / Where to read
 
-- **Русский:** [Литрес](https://www.litres.ru/) — «РелигИИ», Лекс Ди (на модерации); Author.Today — с 7 января 2027.
+- **Русский:** [Литрес](https://www.litres.ru/book/leks-di-34377568/religii-75362573/) — «РелигИИ», бесплатно; Author.Today — с 7 января 2027.
 - **English:** [Substack](https://lexdtuk.substack.com/) (four days, section *fAIth*) · [Wattpad](https://www.wattpad.com/user/lexdtuk).
 
 Файлы в этом репозитории — то, что Арк читает в книге, в его порядке. Их стоит открывать после романа.
